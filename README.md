@@ -4,7 +4,7 @@
 
 A wedding lunch in Mysuru has 500 meals left and 90 minutes to serve them. A driver cancels. A shelter closes while the food is already on the road. FoodRelay's agent finds another way each time, or stops the food safely when there isn't one.
 
-- **Live demo:** _add your Vercel link_
+- **Live demo:** https://foodrelayai.netlify.app
 - **Demo video:** _add your video link_
 
 ## The problem

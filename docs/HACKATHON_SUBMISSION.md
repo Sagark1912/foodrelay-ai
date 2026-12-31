@@ -24,4 +24,4 @@
 
 **Next:** a pilot with real kitchens and food safety officers, accounts and permissions, WhatsApp requests, an adapted dataset from reviewed decisions, more cities.
 
-**Links:** GitHub _add_ · Live site _add_ · Video _add_
+**Links:** GitHub https://github.com/Sagark1912/foodrelay-ai · Live site https://foodrelayai.netlify.app · Video _add_

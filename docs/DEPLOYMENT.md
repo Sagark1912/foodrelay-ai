@@ -1,6 +1,6 @@
 # Put FoodRelay online
 
-The API runs on Render, the website on Vercel. Both have free plans. Supabase is optional, but Render's free plan loses local files whenever it sleeps, so without Supabase open rescues are lost then.
+The API runs on Render, the website on Netlify (https://foodrelayai.netlify.app). Both have free plans. Supabase is optional, but Render's free plan loses local files whenever it sleeps, so without Supabase open rescues are lost then.
 
 ## 1. GitHub
 
@@ -14,14 +14,16 @@ Create a **public** repository and push this folder. `.env` is ignored by git; c
 ## 3. Render
 
 1. **New > Blueprint**, choose the repository. It reads `render.yaml`.
-2. Fill in `ADAPTION_API_KEY`, and `SUPABASE_URL` and `SUPABASE_SERVICE_KEY` if you use them. Leave `ALLOWED_ORIGINS` as `http://localhost:5173` for now.
+2. Fill in `ADAPTION_API_KEY`, and `SUPABASE_URL` and `SUPABASE_SERVICE_KEY` if you use them. `ALLOWED_ORIGINS` is already set to the Netlify address in `render.yaml`.
 3. When it is live, open `https://YOUR-API.onrender.com/api/health`. You should see `"ok": true` and Adaption listed as ready.
 
-## 4. Vercel
+## 4. Netlify
 
-1. **Add New > Project**, choose the repository, set **Root Directory** to `frontend`.
-2. Add an environment variable `VITE_API_URL` = `https://YOUR-API.onrender.com`, then deploy.
-3. Copy the website address into `ALLOWED_ORIGINS` on Render, with no slash at the end. Render restarts by itself.
+1. **Add new site > Import an existing project**, choose the repository. It reads `netlify.toml`, so leave the build settings alone.
+2. In **Site configuration > Environment variables**, add `VITE_API_URL` = `https://YOUR-API.onrender.com`, with no slash at the end.
+3. **Deploys > Trigger deploy > Clear cache and deploy site**. The address is built into the pages, so redeploy whenever it changes.
+
+If the website's address changes, update `ALLOWED_ORIGINS` in `render.yaml` to match.
 
 ## 5. Check it the way a judge would
 
