@@ -14,14 +14,14 @@ Create a **public** repository and push this folder. `.env` is ignored by git; c
 ## 3. Render
 
 1. **New > Blueprint**, choose the repository. It reads `render.yaml`.
-2. Fill in `ADAPTION_API_KEY`, and `SUPABASE_URL` and `SUPABASE_SERVICE_KEY` if you use them. `ALLOWED_ORIGINS` is already set to the Netlify address in `render.yaml`.
+2. Fill in `ADAPTION_API_KEY`, the only value it asks for. `ALLOWED_ORIGINS` is already set to the Netlify address. To use Supabase, add `SUPABASE_URL` and `SUPABASE_SERVICE_KEY` under **Environment** afterwards.
 3. When it is live, open `https://YOUR-API.onrender.com/api/health`. You should see `"ok": true` and Adaption listed as ready.
 
 ## 4. Netlify
 
 1. **Add new site > Import an existing project**, choose the repository. It reads `netlify.toml`, so leave the build settings alone.
-2. In **Site configuration > Environment variables**, add `VITE_API_URL` = `https://YOUR-API.onrender.com`, with no slash at the end.
-3. **Deploys > Trigger deploy > Clear cache and deploy site**. The address is built into the pages, so redeploy whenever it changes.
+2. If Render gave the API a different address, change `VITE_API_URL` in `netlify.toml` to match, with no slash at the end, and push.
+3. Every push rebuilds the website.
 
 If the website's address changes, update `ALLOWED_ORIGINS` in `render.yaml` to match.
 

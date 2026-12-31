@@ -6,6 +6,7 @@
 
 [build.environment]
   NODE_VERSION = "22"
+  VITE_API_URL = "https://foodrelay-api.onrender.com"
 
 # Every address is a page of the same app.
 [[redirects]]
