@@ -12,7 +12,7 @@
 | Accounts, roles, photo upload, SMS, dark mode | Not built |
 | Public repository | Done: https://github.com/Sagark1912/foodrelay-ai |
 | Website | Live: https://foodrelayai.netlify.app |
-| API server on Render | **Not online yet**, so live rescues don't start on the public site |
+| API server on Render | Live: https://foodrelay-api.onrender.com/api/health |
 | Demo video | **Not recorded yet** |
 | ESP32 temperature probe | Code written, **never tested on hardware** |
 
