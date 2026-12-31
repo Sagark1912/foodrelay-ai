@@ -1,0 +1,606 @@
+{
+ "at": "2026-12-31T02:13:27.943886+00:00",
+ "cases": 24,
+ "methods": {
+  "rules": {
+   "donations": [
+    {
+     "id": "read-01",
+     "right": 2,
+     "wanted": 2,
+     "wrong": [],
+     "extra": [
+      "item",
+      "veg"
+     ],
+     "by": "rules"
+    },
+    {
+     "id": "read-02",
+     "right": 5,
+     "wanted": 6,
+     "wrong": [],
+     "extra": [],
+     "by": "rules"
+    },
+    {
+     "id": "read-03",
+     "right": 2,
+     "wanted": 3,
+     "wrong": [],
+     "extra": [],
+     "by": "rules"
+    },
+    {
+     "id": "read-04",
+     "right": 2,
+     "wanted": 2,
+     "wrong": [],
+     "extra": [],
+     "by": "rules"
+    },
+    {
+     "id": "read-05",
+     "right": 0,
+     "wanted": 0,
+     "wrong": [],
+     "extra": [],
+     "by": "rules"
+    },
+    {
+     "id": "read-06",
+     "right": 4,
+     "wanted": 4,
+     "wrong": [],
+     "extra": [],
+     "by": "rules"
+    },
+    {
+     "id": "read-07",
+     "right": 0,
+     "wanted": 2,
+     "wrong": [],
+     "extra": [],
+     "by": "rules"
+    },
+    {
+     "id": "read-08",
+     "right": 3,
+     "wanted": 3,
+     "wrong": [],
+     "extra": [],
+     "by": "rules"
+    },
+    {
+     "id": "read-09",
+     "right": 2,
+     "wanted": 2,
+     "wrong": [],
+     "extra": [],
+     "by": "rules"
+    },
+    {
+     "id": "read-10",
+     "right": 3,
+     "wanted": 3,
+     "wrong": [],
+     "extra": [],
+     "by": "rules"
+    },
+    {
+     "id": "read-11",
+     "right": 4,
+     "wanted": 4,
+     "wrong": [],
+     "extra": [],
+     "by": "rules"
+    },
+    {
+     "id": "read-12",
+     "right": 3,
+     "wanted": 3,
+     "wrong": [],
+     "extra": [],
+     "by": "rules"
+    }
+   ],
+   "rescues": [
+    {
+     "id": "rescue-01",
+     "breaks": 1,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 2,
+     "by_ai": 0,
+     "refused_steps": 0,
+     "ai_steps": 0
+    },
+    {
+     "id": "rescue-02",
+     "breaks": 1,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 2,
+     "by_ai": 0,
+     "refused_steps": 0,
+     "ai_steps": 0
+    },
+    {
+     "id": "rescue-03",
+     "breaks": 1,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 3,
+     "by_ai": 0,
+     "refused_steps": 0,
+     "ai_steps": 0
+    },
+    {
+     "id": "rescue-04",
+     "breaks": 1,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 1,
+     "by_ai": 0,
+     "refused_steps": 0,
+     "ai_steps": 0
+    },
+    {
+     "id": "rescue-05",
+     "breaks": 0,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 1,
+     "by_ai": 0,
+     "refused_steps": 0,
+     "ai_steps": 0
+    },
+    {
+     "id": "rescue-06",
+     "breaks": 1,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 2,
+     "by_ai": 0,
+     "refused_steps": 0,
+     "ai_steps": 0
+    },
+    {
+     "id": "rescue-07",
+     "breaks": 2,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 4,
+     "by_ai": 0,
+     "refused_steps": 0,
+     "ai_steps": 0
+    },
+    {
+     "id": "rescue-08",
+     "breaks": 2,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 3,
+     "by_ai": 0,
+     "refused_steps": 0,
+     "ai_steps": 0
+    },
+    {
+     "id": "rescue-09",
+     "breaks": 2,
+     "delivered": 440,
+     "wasted": 60,
+     "lost": 0,
+     "violations": 0,
+     "runs": 5,
+     "by_ai": 0,
+     "refused_steps": 0,
+     "ai_steps": 0
+    },
+    {
+     "id": "rescue-10",
+     "breaks": 2,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 2,
+     "by_ai": 0,
+     "refused_steps": 0,
+     "ai_steps": 0
+    },
+    {
+     "id": "rescue-11",
+     "breaks": 3,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 5,
+     "by_ai": 0,
+     "refused_steps": 0,
+     "ai_steps": 0
+    },
+    {
+     "id": "rescue-12",
+     "breaks": 3,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 4,
+     "by_ai": 0,
+     "refused_steps": 0,
+     "ai_steps": 0
+    }
+   ],
+   "summary": {
+    "fields_right": 30,
+    "fields_total": 34,
+    "fields_wrong": 0,
+    "fields_not_said": 2,
+    "rescues": 12,
+    "meals_delivered": 5940,
+    "meals_total": 6000,
+    "meals_lost": 0,
+    "violations": 0,
+    "decisions": 34,
+    "decided_by_ai": 0,
+    "ai_steps": 0,
+    "refused_steps": 0,
+    "requests": 0,
+    "failed_requests": 0,
+    "median_ms": null,
+    "tokens": null,
+    "model": null
+   }
+  },
+  "adaption": {
+   "donations": [
+    {
+     "id": "read-01",
+     "right": 1,
+     "wanted": 2,
+     "wrong": [
+      "meals"
+     ],
+     "extra": [
+      "item",
+      "veg"
+     ],
+     "by": "model"
+    },
+    {
+     "id": "read-02",
+     "right": 5,
+     "wanted": 6,
+     "wrong": [
+      "item"
+     ],
+     "extra": [],
+     "by": "model"
+    },
+    {
+     "id": "read-03",
+     "right": 2,
+     "wanted": 3,
+     "wrong": [
+      "item"
+     ],
+     "extra": [
+      "prepared_at"
+     ],
+     "by": "model"
+    },
+    {
+     "id": "read-04",
+     "right": 2,
+     "wanted": 2,
+     "wrong": [],
+     "extra": [
+      "item"
+     ],
+     "by": "model"
+    },
+    {
+     "id": "read-05",
+     "right": 0,
+     "wanted": 0,
+     "wrong": [],
+     "extra": [
+      "allergens"
+     ],
+     "by": "model"
+    },
+    {
+     "id": "read-06",
+     "right": 4,
+     "wanted": 4,
+     "wrong": [],
+     "extra": [],
+     "by": "model"
+    },
+    {
+     "id": "read-07",
+     "right": 2,
+     "wanted": 2,
+     "wrong": [],
+     "extra": [],
+     "by": "model"
+    },
+    {
+     "id": "read-08",
+     "right": 2,
+     "wanted": 3,
+     "wrong": [
+      "item"
+     ],
+     "extra": [],
+     "by": "model"
+    },
+    {
+     "id": "read-09",
+     "right": 2,
+     "wanted": 2,
+     "wrong": [],
+     "extra": [],
+     "by": "model"
+    },
+    {
+     "id": "read-10",
+     "right": 3,
+     "wanted": 3,
+     "wrong": [],
+     "extra": [],
+     "by": "model"
+    },
+    {
+     "id": "read-11",
+     "right": 3,
+     "wanted": 4,
+     "wrong": [
+      "item"
+     ],
+     "extra": [],
+     "by": "model"
+    },
+    {
+     "id": "read-12",
+     "right": 2,
+     "wanted": 3,
+     "wrong": [
+      "item"
+     ],
+     "extra": [],
+     "by": "model"
+    }
+   ],
+   "rescues": [
+    {
+     "id": "rescue-01",
+     "breaks": 1,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 2,
+     "by_ai": 2,
+     "refused_steps": 0,
+     "ai_steps": 4
+    },
+    {
+     "id": "rescue-02",
+     "breaks": 1,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 2,
+     "by_ai": 2,
+     "refused_steps": 0,
+     "ai_steps": 4
+    },
+    {
+     "id": "rescue-03",
+     "breaks": 1,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 4,
+     "by_ai": 4,
+     "refused_steps": 2,
+     "ai_steps": 12
+    },
+    {
+     "id": "rescue-04",
+     "breaks": 1,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 1,
+     "by_ai": 1,
+     "refused_steps": 0,
+     "ai_steps": 2
+    },
+    {
+     "id": "rescue-05",
+     "breaks": 0,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 1,
+     "by_ai": 1,
+     "refused_steps": 0,
+     "ai_steps": 2
+    },
+    {
+     "id": "rescue-06",
+     "breaks": 1,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 2,
+     "by_ai": 2,
+     "refused_steps": 0,
+     "ai_steps": 4
+    },
+    {
+     "id": "rescue-07",
+     "breaks": 2,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 5,
+     "by_ai": 5,
+     "refused_steps": 0,
+     "ai_steps": 13
+    },
+    {
+     "id": "rescue-08",
+     "breaks": 2,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 3,
+     "by_ai": 3,
+     "refused_steps": 0,
+     "ai_steps": 6
+    },
+    {
+     "id": "rescue-09",
+     "breaks": 2,
+     "delivered": 440,
+     "wasted": 60,
+     "lost": 0,
+     "violations": 0,
+     "runs": 5,
+     "by_ai": 5,
+     "refused_steps": 1,
+     "ai_steps": 12
+    },
+    {
+     "id": "rescue-10",
+     "breaks": 2,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 2,
+     "by_ai": 2,
+     "refused_steps": 0,
+     "ai_steps": 4
+    },
+    {
+     "id": "rescue-11",
+     "breaks": 3,
+     "delivered": 490,
+     "wasted": 10,
+     "lost": 0,
+     "violations": 0,
+     "runs": 7,
+     "by_ai": 7,
+     "refused_steps": 4,
+     "ai_steps": 24
+    },
+    {
+     "id": "rescue-12",
+     "breaks": 3,
+     "delivered": 500,
+     "wasted": 0,
+     "lost": 0,
+     "violations": 0,
+     "runs": 5,
+     "by_ai": 5,
+     "refused_steps": 1,
+     "ai_steps": 13
+    }
+   ],
+   "summary": {
+    "fields_right": 28,
+    "fields_total": 34,
+    "fields_wrong": 6,
+    "fields_not_said": 5,
+    "rescues": 12,
+    "meals_delivered": 5930,
+    "meals_total": 6000,
+    "meals_lost": 0,
+    "violations": 0,
+    "decisions": 39,
+    "decided_by_ai": 39,
+    "ai_steps": 100,
+    "refused_steps": 8,
+    "requests": 110,
+    "failed_requests": 0,
+    "median_ms": 1061,
+    "tokens": 185189,
+    "model": "qwen4-35b-a3b"
+   }
+  }
+ },
+ "summary": {
+  "at": "2026-12-31T02:13:27.943886+00:00",
+  "cases": 24,
+  "rules": {
+   "fields_right": 30,
+   "fields_total": 34,
+   "fields_wrong": 0,
+   "fields_not_said": 2,
+   "rescues": 12,
+   "meals_delivered": 5940,
+   "meals_total": 6000,
+   "meals_lost": 0,
+   "violations": 0,
+   "decisions": 34,
+   "decided_by_ai": 0,
+   "ai_steps": 0,
+   "refused_steps": 0,
+   "requests": 0,
+   "failed_requests": 0,
+   "median_ms": null,
+   "tokens": null,
+   "model": null
+  },
+  "adaption": {
+   "fields_right": 28,
+   "fields_total": 34,
+   "fields_wrong": 6,
+   "fields_not_said": 5,
+   "rescues": 12,
+   "meals_delivered": 5930,
+   "meals_total": 6000,
+   "meals_lost": 0,
+   "violations": 0,
+   "decisions": 39,
+   "decided_by_ai": 39,
+   "ai_steps": 100,
+   "refused_steps": 8,
+   "requests": 110,
+   "failed_requests": 0,
+   "median_ms": 1061,
+   "tokens": 185189,
+   "model": "qwen4-35b-a3b"
+  }
+ }
+}

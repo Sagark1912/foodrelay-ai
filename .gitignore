@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+frontend/dist/
+*.db
+*.db-*
+*.log
+firmware/**/config.h
+frontend/.vercel/
+design-backup/
+presentation/FoodRelay-AI-Pitch.*
+datasets/~*
+~$*

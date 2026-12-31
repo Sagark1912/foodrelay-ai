@@ -1,0 +1,32 @@
+{"id": "read-01", "kind": "donation", "synthetic": true, "language": "en", "text": "90 chapatis, rice for 40 people and vegetable curry are remaining from a function in Mysuru. Prepared at 4 PM.", "expected": {"meals": 40, "prepared_at": "16:00"}}
+{"id": "read-02", "kind": "donation", "synthetic": true, "language": "en", "text": "We have 150 plates of veg pulao, made at 1 pm, hot, in covered boxes", "expected": {"item": "Vegetable pulao", "meals": 150, "veg": true, "prepared_at": "13:00", "storage": "hot", "packed": true}}
+{"id": "read-03", "kind": "donation", "synthetic": true, "language": "en", "text": "Sixty servings of sambar rice, refrigerated since noon", "expected": {"item": "Rice and sambar", "meals": 60, "storage": "chilled"}}
+{"id": "read-04", "kind": "donation", "synthetic": true, "language": "en", "text": "Leftover mutton curry, 35 portions, it smells fine", "expected": {"meals": 35, "veg": false}}
+{"id": "read-05", "kind": "donation", "synthetic": true, "language": "en", "text": "There is food, please come fast", "expected": {}}
+{"id": "read-06", "kind": "donation", "synthetic": true, "language": "en", "text": "Puliyogare for 110 people, contains peanuts, it is 64 degrees", "expected": {"item": "Puliyogare", "meals": 110, "temp_c": 64, "allergens": ["nuts"]}}
+{"id": "read-07", "kind": "donation", "synthetic": true, "language": "en", "text": "It was never served to guests and it's stored far from the garbage", "expected": {"unserved": true, "away_from_waste": true}}
+{"id": "read-08", "kind": "donation", "synthetic": true, "language": "hi", "text": "हमारे पास 80 लोगों की बिरयानी बची है, चिकन वाली", "expected": {"item": "Biryani", "meals": 80, "veg": false}}
+{"id": "read-09", "kind": "donation", "synthetic": true, "language": "hi", "text": "शाम 5 बजे बना था, अभी भी गर्म है", "expected": {"prepared_at": "17:00", "storage": "hot"}}
+{"id": "read-10", "kind": "donation", "synthetic": true, "language": "hi", "text": "उपमा 30 प्लेट, शाकाहारी", "expected": {"item": "Upma", "meals": 30, "veg": true}}
+{"id": "read-11", "kind": "donation", "synthetic": true, "language": "kn", "text": "150 ಪ್ಲೇಟ್ ವೆಜ್ ಪಲಾವ್ ಉಳಿದಿದೆ, ಮಧ್ಯಾಹ್ನ 1 ಗಂಟೆಗೆ ಮಾಡಿದ್ದು", "expected": {"item": "Vegetable pulao", "meals": 150, "veg": true, "prepared_at": "13:00"}}
+{"id": "read-12", "kind": "donation", "synthetic": true, "language": "kn", "text": "ಉಪ್ಪಿಟ್ಟು 25 ಜನರಿಗೆ, ಹೊರಗೆ ಇಟ್ಟಿದ್ದೇವೆ", "expected": {"item": "Upma", "meals": 25, "storage": "ambient"}}
+{"id": "fresh-01", "kind": "donation", "synthetic": true, "language": "en", "text": "forty five portions of lemon rice, we cooked it around 11 in the morning, sitting on the counter", "expected": {"item": "Lemon rice", "meals": 45, "prepared_at": "11:00", "storage": "ambient"}}
+{"id": "fresh-02", "kind": "donation", "synthetic": true, "language": "en", "text": "200 vadas and enough kesari bath for 75 people, all vegetarian", "expected": {"meals": 75, "veg": true}}
+{"id": "fresh-03", "kind": "donation", "synthetic": true, "language": "en", "text": "Our egg curry for 55 is in the fridge, we put it there at 3 pm", "expected": {"item": "Egg curry", "meals": 55, "storage": "chilled", "allergens": ["egg"]}}
+{"id": "fresh-04", "kind": "donation", "synthetic": true, "language": "en", "text": "Can you send a van to our hall today", "expected": {}}
+{"id": "fresh-05", "kind": "donation", "synthetic": true, "language": "hi", "text": "राजमा चावल 65 लोगों के लिए, सुबह 11 बजे पकाया, साफ़ ढके बर्तनों में", "expected": {"item": "Rajma rice", "meals": 65, "prepared_at": "11:00", "packed": true}}
+{"id": "fresh-06", "kind": "donation", "synthetic": true, "language": "hi", "text": "इसमें काजू और दूध है", "expected": {"allergens": ["nuts", "milk"]}}
+{"id": "fresh-07", "kind": "donation", "synthetic": true, "language": "kn", "text": "ಚಿತ್ರಾನ್ನ 85 ಜನರಿಗೆ, ಸಸ್ಯಾಹಾರ, ಬಿಸಿಯಾಗಿದೆ", "expected": {"item": "Chitranna", "meals": 85, "veg": true, "storage": "hot"}}
+{"id": "fresh-08", "kind": "donation", "synthetic": true, "language": "kn", "text": "ಅತಿಥಿಗಳಿಗೆ ಬಡಿಸಿಲ್ಲ, ಮುಚ್ಚಿದ ಪಾತ್ರೆಯಲ್ಲಿದೆ", "expected": {"unserved": true, "packed": true}}
+{"id": "rescue-01", "kind": "rescue", "synthetic": true, "seed": 500, "breaks": ["cancel"]}
+{"id": "rescue-02", "kind": "rescue", "synthetic": true, "seed": 501, "breaks": ["breakdown"]}
+{"id": "rescue-03", "kind": "rescue", "synthetic": true, "seed": 502, "breaks": ["shelter"]}
+{"id": "rescue-04", "kind": "rescue", "synthetic": true, "seed": 503, "breaks": ["jam"]}
+{"id": "rescue-05", "kind": "rescue", "synthetic": true, "seed": 504, "breaks": ["refuse"]}
+{"id": "rescue-06", "kind": "rescue", "synthetic": true, "seed": 505, "breaks": ["room"]}
+{"id": "rescue-07", "kind": "rescue", "synthetic": true, "seed": 506, "breaks": ["cancel", "shelter"]}
+{"id": "rescue-08", "kind": "rescue", "synthetic": true, "seed": 507, "breaks": ["breakdown", "cancel"]}
+{"id": "rescue-09", "kind": "rescue", "synthetic": true, "seed": 508, "breaks": ["shelter", "shelter"]}
+{"id": "rescue-10", "kind": "rescue", "synthetic": true, "seed": 509, "breaks": ["jam", "cancel"]}
+{"id": "rescue-11", "kind": "rescue", "synthetic": true, "seed": 510, "breaks": ["cancel", "cancel", "shelter"]}
+{"id": "rescue-12", "kind": "rescue", "synthetic": true, "seed": 511, "breaks": ["breakdown", "shelter", "jam"]}

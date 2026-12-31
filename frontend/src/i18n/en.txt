@@ -1,0 +1,597 @@
+1|{n} meals
+2|closed
+3|{n} received
+4|{n} coming
+5|Traffic jam
+6|{n} with {who}
+7|Map of Mysuru with vehicles, shelters and routes
+8|{who} broke down too. Everyone is out, so the food waits for the next free driver.
+9|{who} broke down with {n} meals on board. {driver} is on the way.
+10|{who} has the food and is carrying on to {place}.
+11|broke down
+12|on the way
+13|Unrolling the leaf
+14|Safety check
+15|Shelters
+16|Plans
+17|Routes
+18|Assigned
+19|Asked
+20|More room
+21|Progress
+22|Replanned
+23|Confirmed
+24|Stopped
+25|Plan
+26|Meals
+27|Last drop
+28|To spare
+29|Need met
+30|chosen
+31|{m} min
+32|The rules refused this step, so the agent looked for another way.
+33|Refused
+34|Decided by the backup rules.
+35|Decided by {name} and the backup rules in {n} seconds.
+36|Decided by {name} in {n} seconds.
+37|Working it out. The clock has slowed down.
+38|Agent decisions
+39|Everything that happened
+40|Each decision appears here: what happened, the plans the agent compared, and why it chose one.
+41|Rescue finished
+42|of {total} meals reached people
+43|Nothing went wrong this time. Try breaking something.
+44|{n} meals can't be served safely, so they go to waste recovery.
+45|Run it again
+46|Food passport
+47|Close
+48|**{n} things** went wrong on the way.
+49|Without replanning, **{n} meals** would have arrived. The agent saved the other {rest}.
+50|The last box arrived with **{span}** to spare.
+51|{n} meals to {place}
+52|Due {time}, too late
+53|Due {time}
+54|Break down {who}'s vehicle
+55|Cancel {who}
+56|{span} to spare
+57|Deliveries
+58|The agent is writing the first tickets.
+59|500 meals are left. They have 90 minutes.
+60|Sign off the food, and the agent hangs a ticket here for every delivery. Then try to stop it: pull tickets off the rail, or click anything on the map.
+61|This rescue has ended
+62|Demo rescues are kept for 30 days. Start a new one to continue.
+63|Start a new rescue
+64|Can't reach the server
+65|Opening the rescue
+66|Check your connection, then reload the page.
+67|This takes a moment.
+68|Reload
+69|Mission control
+70|Donate food
+71|Prevent waste
+72|FoodRelay AI, front page
+73|Main menu
+74|Connection lost. Reconnecting; what you see may be out of date.
+75|Passed
+76|Failed
+77|Not known
+78|{n} meals of {item} are waiting
+79|A food safety supervisor signs before anything moves.
+80|Clause numbers are from FSSAI's 2019 surplus food regulations. They set no hours and no hot-holding temperature, so those limits are this kitchen's own policy.
+81|Supervisor's name
+82|Sign off and start the rescue
+83|Reject
+84|Hand over by {time}
+85|{who} and {n} more
+86|Signed off at {time}
+87|The striped 10 minutes are kept free.
+91|{time} tomorrow
+92|Language
+93|not set
+94|{h} h {m} min
+95|Waiting for both to answer
+96|Waiting for {who}
+97|Next trip
+98|{who} is on the way to collect
+99|Loading and checking
+100|On the road
+101|Waiting for the QR check
+102|{n} meals confirmed
+103|Need first
+104|Fastest
+105|Fewest trips
+106|Something went wrong on this page
+107|This page doesn't exist
+108|Start a rescue
+109|Resume
+110|Pause
+111|Demo speed
+112|Real time
+113|{n}× speed
+114|Volunteer cancels
+115|Vehicle breaks down
+116|Shelter closes
+117|No answer
+118|Food goes cold
+119|Probe fails
+120|Make something go wrong
+121|or pull a ticket down, or click the map
+122|Click a road
+123|{vehicle} for {n} meals.
+124|Broken down.
+125|Not available.
+126|Free, and waiting for a call.
+127|Food is at {t} °C.
+128|Room for {n} more
+129|Closed: {why}.
+130|Last delivery {n} days ago.
+131|Had a delivery today.
+132|Need: {n} out of 100.
+133|Can't take {what}.
+134|Bring {who} back
+135|{who} cancels
+136|Close this shelter
+137|Open it again
+138|Scan to take over on a real phone.
+139|Open it in a new tab
+140|{who} drives: {vehicle}, up to {n} meals.
+141|Due {time}, with {span} to spare.
+142|The probe failed. Measure the food yourself when it arrives.
+143|Travel time is an estimate, because the road service didn't answer.
+144|3D map
+145|Flat map
+146|Click a road to block it for 40 minutes
+147|The clock is paused. Resume
+148|Every person and organisation here is invented. Roads and travel times are real.
+149|The AI service is unavailable, so backup rules are deciding.
+150|What food is it?
+151|About how many meals are left?
+152|Is it vegetarian?
+153|What time was it cooked?
+154|Is it being kept hot, in a fridge, or at room temperature?
+155|What temperature is it now? Use a food thermometer.
+156|Was it kept apart from the food served to guests?
+157|Is it in clean, covered containers?
+158|Is it stored away from waste?
+159|Does it contain nuts, milk, gluten, egg or soy?
+160|That's everything. Check the answers, then send it for the safety sign-off.
+161|What food do you have, and how many meals?
+162|Yes
+163|No
+164|Some answers are missing
+165|Checks passed. Waiting for the supervisor
+166|Signed off. The agent is on it
+167|This food can't go to people
+168|This rescue is finished
+169|The agent sends it to composting or biogas, never to animals.
+170|Go to mission control to sign off
+171|Watch in mission control
+172|Fill in the gaps
+173|Donate more food
+174|Listening. Tap to finish
+175|Speak
+176|You said:
+177|Or type it
+178|150 plates of vegetable pulao, cooked at 1 pm
+179|Reading
+180|Add
+181|Read questions aloud after I speak
+182|Check before you send
+183|Donor
+184|Food
+185|Cooked at
+186|Kept
+187|Choose
+188|Hot
+189|In a fridge
+190|Outside
+191|Now, °C
+192|Vegetarian
+193|Kept apart from food served to guests
+194|In clean, covered containers
+195|Stored away from waste
+196|Contains
+197|None of these
+198|The demo clock says {time}. A photo can't show that food is safe, so none is asked for.
+199|Send for the safety check
+200|The driver just cancelled. 500 meals are still warm.
+201|FoodRelay is an AI agent that finishes a food rescue when people and vehicles can't.
+202|Start a live rescue
+203|Break a van
+204|{n} meals dropped off since you arrived
+205|Click any moving van to break it down
+206|The driver cancels
+207|180 meals, still at the hall
+208|The meals move to whoever can still make it, and everyone is asked again.
+209|The van breaks down
+210|130 meals, on the roadside
+211|Other drivers go to the roadside and take the food on from there.
+212|The shelter closes
+213|150 meals, already on the way
+214|The same driver turns towards a new shelter. If it's too small, others are asked to make room.
+215|Nobody answers
+216|5 minutes of silence
+217|Silence counts as no. The agent asks the next person.
+218|Traffic stops
+219|Now due too late
+220|The delivery is planned again. If it's still on time, nothing changes, and it says so.
+221|The food cools
+222|Below 60 °C
+223|Rules stop it at once. It goes to composting or biogas, never to people or animals.
+224|The AI goes down
+225|No model answers
+226|Backup rules finish the job with the same tools, and the screen says who decided.
+227|Seven ways a rescue falls apart
+228|Finding a shelter is the easy part. Tear a ticket off the rail to see what the agent does when the plan breaks.
+229|Hang the tickets back up
+230|Imran makes a second trip
+231|All 180 meals
+232|Gokulam, 9 days since its last delivery
+233|Divya and Kiran leave now
+234|90 meals each
+235|Gokulam, and Vidyaranyapuram, fed yesterday
+236|You're the dispatcher. It's {time}.
+237|Ravi has cancelled, and 180 meals must be handed over by {time}. The rules allow two plans. Which would you choose?
+238|Your choice
+239|The agent's choice
+240|{who} has waited longest, and this still leaves {n} minutes.
+241|That was the AI's reason in a real run.
+242|You both chose the shelter that had waited longest.
+243|Yours arrives sooner and is just as safe. Weighing the two is the agent's job; keeping both inside the rules is the code's.
+244|Vegetable pulao
+245|Food for Disposal
+246|Safety isn't up to the AI
+247|Let the food cool. At one point the rules take over, and nothing the AI says can change it.
+248|Temperature, °C
+249|Safe to deliver. A named supervisor has signed for it, and a probe watches it on the way.
+250|Stopped. The delivery is cancelled, the shelter is told, and the food is sent to composting or biogas.
+251|Hot, covered
+252|Type
+253|Say it the way you'd say it
+254|A cook with full hands can just talk. FoodRelay fills in the label, and asks only for what's missing.
+255|Next question: what temperature is it now?
+256|Now try to stop it.
+257|You get a wedding hall in Mysuru, six drivers, six shelters and 90 minutes. Cancel people, close shelters, block roads. See how many of the 500 meals still arrive.
+258|The world wasted 1.05 billion tonnes of food in 2022, while 783 million people went hungry
+259|The van scene at the top of this page is scripted; the live rescue is where the AI decides. Every person and organisation is invented.
+260|Turn sound off
+261|Turn sound on
+262|Scan to see where this food has been and who signed for it.
+263|Food name, source, dates and vegetarian mark are the label fields in FSSAI regulation 6(3). Allergens are this network's own addition.
+264|Print the label
+265|Download the record
+266|Where it went
+267|Signed off by {name}
+268|Not signed off yet
+269|{who} takes {n} to {place}
+270|Collected at {time}.
+271|Not collected yet.
+272|Confirmed by QR code at {time}.
+273|{n} meals marked Food for Disposal and sent to {place}
+274|{n} temperature readings on the way, from {high} °C down to {low} °C.
+275|Surplus food record
+276|The twelve entries FSSAI's Schedule II asks donors and distributors to keep.
+277|Kept in English, to match the official form.
+278|Hello, {who}
+279|You delivered {n} meals today.
+280|Your vehicle is marked as broken down.
+281|You are marked as unavailable.
+282|The agent is finding someone else.
+283|I'm available again
+284|Nothing to collect right now
+285|Keep this page open. A request appears here when food needs a driver.
+286|My vehicle broke down
+287|I can't make it
+288|Your position on the map is simulated for this demo.
+289|Already in your vehicle
+290|Broken-down vehicle on the route
+291|Can you take {n} meals?
+292|Collect
+293|Deliver
+294|Arrive
+295|Yes, I'll go
+296|No, I can't
+297|Due {time}. Hand over by {limit}.
+298|Before you load
+299|Wash your hands and wear clean clothes
+300|Take covered containers only, and keep them off the floor
+301|Put the temperature probe in the box and close it
+302|Scan the QR code
+303|Show this at the shelter. They scan it, or type:
+304|Open for food again
+305|Can you make room for {n} more meals?
+306|Non-vegetarian
+307|None declared
+308|No food on the way
+309|Requests appear here when a donation matches your kitchen.
+310|Meals you can serve today
+311|Save
+312|Close for today
+313|We can take
+314|Yes, {n}
+315|Confirm a delivery
+316|Or type the code
+317|Meals received
+318|From probe
+319|Confirm delivery
+320|The camera isn't available. Type the code instead.
+321|Stop scanning
+322|{n} guests, {k}% confirmed
+323|Closest past events:
+324|{n} left over
+325|{who} on standby
+326|Put drivers on standby
+327|cook {n}% less {item}
+328|Checked on {total} later events that weren't used to choose the number: everyone would still have been fed at {n} of them, with {k} fewer meals wasted.
+329|{n} eaten
+330|Surplus expected soon
+331|Meals likely to be left over, based on the most similar past events. Drivers can be ready before the donor calls.
+332|Tested on {total} past events, each forecast without seeing its own result: typically {n} meals off, against {k} for a plain average. This history is sample data made for the demo.
+333|Cook less, waste less
+334|**{n}%** of what this kitchen cooks is left over, about {total} meals each time.
+335|Who needs food most
+336|The nearest shelter isn't always the one that has waited longest. Need combines meals each shelter asked for but didn't get with the days since its last delivery.
+337|Shelter
+338|Need, out of 100
+339|Missed meals
+340|Last delivery
+341|Room today
+342|Phone page
+343|{n} people
+344|Opens at {time}
+345|{n} days ago
+346|Today
+347|Open
+348|Volunteers
+349|Can't drive until the hygiene checklist is done
+350|On a delivery
+351|On standby for a forecast
+352|Available
+353|The rescue couldn't start
+354|Setting up a rescue in Mysuru
+355|The server was asleep and is waking up. This can take up to a minute the first time.
+356|Nothing needs to change.
+357|The AI service is busy or offline. Backup rules took over.
+358|This arrives soonest, with {n} minutes to spare.
+359|This reaches the shelters in greatest need.
+360|{n} meals are assigned to {k} shelters, the last due {time}.
+361|{n} meals still need a home; waiting for a reply.
+362|Nothing else is waiting.
+363|Too many requests. Wait a minute and try again.
+364|This rescue no longer exists. Start a new one.
+365|Phone is out of reach
+366|Speech isn't available right now. Type your message instead.
+367|That recording is too long. Keep it under a minute.
+368|This demo holds eight donations. Start a new rescue to add more.
+369|Available again
+370|closed for today
+371|{who} updated how much it can take.
+372|Only {n} meals of vehicle space are free, and up to {total} may be needed.
+373|{who} on standby. {low} to {high} meals expected
+374|Offered {n} meals of {item}
+375|{id} cannot go to people. {why}
+376|Enter the name of the person signing off.
+377|Rejected {id}
+378|Rejected by {name}
+379|Signed off {id}. Hand over by {time}
+380|New donation {id} approved: {n} meals of {item} at {place}.
+381|Can make room for {n} more meals
+382|{who} agreed to take {n} more meals.
+383|Cannot take any more meals
+384|{who} has no extra room.
+385|This request is no longer open.
+386|Said no to {n} meals
+387|{who} said no
+388|said no today
+389|{who} said no to {n} meals ({id}).
+390|Can take {n} of {total} meals
+391|{who} can only take {n} meals, so some food needs another home.
+392|{who} will take {n} meals to {place}
+393|Can take {n} meals today
+394|{who} has less room
+395|{who} has less room than before; {n} meals need another destination.
+396|{who} is already carrying the food. Report a breakdown instead.
+397|Can't make it
+398|{who} cancelled
+399|{who} cancelled before collecting {n} meals.
+400|{who}'s vehicle broke down
+401|Broke down with {n} meals on board
+402|{who}'s vehicle broke down; {n} meals are stranded at the roadside.
+403|{who}'s vehicle broke down before collecting the food.
+404|Can't take food today: {why}
+405|{who} closed
+406|{who} closed unexpectedly; {n} meals need another destination.
+407|Heavy jam reported on the map
+408|Every delivery is still on time, with {n} minutes to spare. No change needed.
+409|No usable reading. The food must be measured by hand before handover
+410|Temperature reached {t} °C, but needs {band}
+411|Stopped {n} meals. {why}
+412|Safety rules stopped {n} meals (lot {id}). {why}.
+413|That code doesn't match a delivery on its way.
+414|This box is for {place}.
+415|This box hasn't arrived yet. It is due at {time}.
+416|The {time} time limit has passed
+417|The time limit has passed, so this food can't be served.
+418|The probe has no reading. Measure the food and enter its temperature.
+419|The food is at {t} °C and needs {band}, so it can't be served.
+420|Enter a number from 0 to {n}.
+421|Confirmed {n} meals. {short} missing
+422|Confirmed {n} meals
+423|{id} finished: {n} of {total} meals reached people
+424|{n} meals would reach {place} at {time}, too late
+425|{n} meals to {place} ({id}) would now arrive at {time}, after the {limit} limit.
+426|The jam has cleared
+427|No answer after {n} minutes
+428|{who} did not answer
+429|did not answer
+430|{who} did not answer about {n} meals.
+431|Reached {place} with {n} meals
+432|Collected {n} meals at {t} °C
+433|Collected {n} meals
+434|{t} °C or hotter
+435|{t} °C or colder
+436|Donor is registered
+437|Food was never served to guests
+438|Donor confirmed
+439|Already served, so it cannot be donated
+440|Ask the donor
+441|Packed in clean, covered containers
+442|Food is not covered
+443|Kept away from waste
+444|Stored with waste
+445|Label can be completed
+446|Name, time or veg mark is missing
+447|Name, source, dates, veg or non-veg
+448|Allergens stated
+449|Kept at a safe temperature
+450|Ask how the food is stored
+451|Needs {band}
+452|{t} °C, needs {band}
+453|Room temperature, so the time limit is short
+454|{n} hours after cooking at {time}
+455|Donor's own use-by time
+456|Still inside its time limit
+457|Preparation time is in the future
+458|Limit was {time}
+459|Hand over by {time}: {why}
+460|Needs preparation time and storage
+461|The service restarted. Check every delivery and every unplaced meal.
+462|Safety checks passed and signed off by {name}.
+463|This food is not cleared for people.
+464|{n} shelters can take this food, {k} are ruled out.
+465|Checked {n} deliveries, {k} running late.
+466|{who} confirmed {n} meals by QR code.
+467|No safe way to place these {n} meals right now.
+468|Compared {k} plans. The best places {n} of {total} meals.
+469|One plan is best on every measure. It places all {n} meals.
+470|Compared {k} plans that place all {n} meals.
+471|Asked {who} to make room for {n} more.
+472|Took {n} meals off a late delivery and found {k} other plans.
+473|No shelter could take it in time
+474|{n} meals cannot reach people safely, so they go to {place}.
+475|Ravi
+476|Asha
+477|Imran
+478|Divya
+479|Joseph
+480|Kiran
+481|Meena
+482|Van
+483|Auto
+484|Car
+485|Scooter
+486|Agrahara
+487|Vijayanagar
+488|Devaraja Mohalla
+489|Nazarbad
+490|Gokulam
+491|Vidyaranyapuram
+492|Siddhartha Layout
+493|Kuvempunagar
+494|Bannimantap
+495|Lakshmipuram
+496|Saraswathipuram
+497|Udayagiri
+498|Jayalakshmipuram
+499|Ittigegud
+500|Yadavagiri
+501|Ramakrishnanagar
+502|Mysuru
+503|Palace Road Wedding Hall
+504|Vijayanagar College Canteen
+505|Sayyaji Rao Road Restaurant
+506|Wedding hall
+507|College canteen
+508|Restaurant
+509|Nazarbad Shelter
+510|Gokulam Community Kitchen
+511|Vidyaranyapuram Shelter
+512|Siddhartha Layout Day Centre
+513|Kuvempunagar Children's Home
+514|Bannimantap Night Shelter
+515|Kesare Biogas Unit
+516|Vidyaranyapuram Compost Yard
+517|Bisi bele bath
+518|Curd rice
+519|Rice and sambar
+520|Chapati and curry
+521|Idli
+522|Biryani
+523|Upma
+524|Puliyogare
+525|Nuts
+526|Milk
+527|Gluten
+528|Egg
+529|Soy
+530|Safety rules
+531|Rescue
+532|Traffic
+533|Temperature probe
+534|Waste recovery
+535|Forecast
+536|House policy
+537|Wedding dinner
+538|College lunch
+539|Reception, rain expected
+540|Sunday buffet
+541|Tomorrow
+542|Sunday
+543|Source
+544|Prepared
+545|Eat before
+546|Not stated
+547|Getting good {a} food to {b} people in time
+548|Meals served
+549|{n} went to waste recovery
+550|Time left
+551|The agent is planning
+552|Sign off the food to begin
+553|{n} problems handled so far
+554|{n} deliveries moving
+555|Nothing is moving now
+556|Approve the new plan
+557|Nothing changes until you approve.
+558|Before
+559|New plan
+560|Or choose another checked plan
+561|Use this plan
+562|Adaption AI
+563|Adaption Intelligence Center
+564|Backup rules
+565|Donations read
+566|Rescues planned
+567|Rescues replanned
+568|Connection tests
+569|Adaption answered.
+570|Adaption didn't answer: {why}
+571|Requests answered
+572|Failed requests
+573|Typical response time
+574|Tokens used
+575|Adaption makes this app's AI decisions
+576|Adaption is not connected yet
+577|Model
+578|Last answer
+579|Making the decisions now: {name}.
+580|Send a test request
+581|Recent AI requests
+582|No AI requests yet.
+583|These numbers come from real requests on this server. Prompts, answers and names are never stored here.
+584|Plans changed by people
+585|Evaluation
+586|Fields read correctly
+587|Late or overfilled deliveries
+588|Adaption hasn't been evaluated yet.
+589|What the agent did in this rescue
+590|Nothing yet.
+591|Ask me before changing plans
+592|Read by {name}
+593|Waiting for the coordinator to approve the new plan.
+594|Adaption isn't set up on this server, because it has no API key.
+595|The plan waiting for approval no longer works, so the agent is planning again.
+596|That plan is no longer available. A new one is on its way.
+597|Coordinator
+598|Chose a different plan
+599|Approved the new plan
+600|{n} meals are still left after the approved plan.
