@@ -31,7 +31,7 @@ function Hero() {
       <motion.div style={still ? undefined : { y: lift, opacity: fade }} className="pointer-events-none relative z-10 mx-auto flex h-full max-w-[92rem] flex-col px-5 pt-24 pb-6 md:px-10 md:pt-32">
         <h1 className="wide hero max-w-[11ch] text-[clamp(2.6rem,min(5vw,8.6vh),5rem)] leading-[1.02]">{t("The driver just cancelled. 500 meals are still warm.")}</h1>
         <p className="lead mt-5 max-w-[30ch] text-xl leading-snug lg:text-2xl">{t("FoodRelay is an AI agent that finishes a food rescue when people and vehicles can't.")}</p>
-        <div className="pointer-events-auto mt-7 flex flex-wrap gap-3"><Start>{t("Start a live rescue")}</Start>{three && <button className="btn btn-bar min-h-14 px-6 text-xl" onClick={() => setPoke((n) => n + 1)}>{t("Break a van")}</button>}</div>
+        <div className="pointer-events-auto mt-7 flex flex-wrap gap-3"><Start>{t("Start a live rescue")}</Start>{three && <button className="btn btn-bar min-h-14 px-6 text-xl" onClick={() => setPoke((n) => n + 1)}>{t("Break a van")}</button>}<Link href="/help" className="btn btn-bar min-h-14 px-6 text-xl">{t("Step-by-step demo")}</Link></div>
         <div className="mt-auto flex flex-wrap items-end justify-between gap-3">
           <div aria-live="polite" className="min-h-14 max-w-[25rem]">
             <AnimatePresence mode="wait">{story.text && <motion.p key={story.n} initial={{ y: 26, rotate: -1.5, opacity: 0 }} animate={{ y: 0, rotate: 0, opacity: 1 }} exit={{ opacity: 0, y: -10 }} className="rounded-lg bg-ink px-5 py-3 text-lg leading-snug text-white shadow-ticket">{story.text}</motion.p>}</AnimatePresence>
@@ -232,7 +232,7 @@ export function Landing() {
   useEffect(() => { call("/api/health").catch(() => undefined); }, []); // wakes a sleeping free server while people read
   return (
     <div className="bg-sage p-3">
-      <nav aria-label={t("Main menu")} className="on-leaf fixed inset-x-5 top-5 z-50 mx-auto flex max-w-[90rem] items-center justify-between gap-2 rounded-[1.6rem] bg-ink py-2 pr-2 pl-4"><Logo light /><div className="flex items-center gap-2"><LanguagePicker dark /><SoundButton bar /><Link href="/start" className="btn btn-main max-sm:hidden">{t("Start a rescue")}</Link></div></nav>
+      <nav aria-label={t("Main menu")} className="on-leaf fixed inset-x-5 top-5 z-50 mx-auto flex max-w-[90rem] items-center justify-between gap-2 rounded-[1.6rem] bg-ink py-2 pr-2 pl-4"><Logo light /><div className="flex items-center gap-2"><LanguagePicker dark /><SoundButton bar /><Link href="/help" className="btn btn-bar max-md:hidden">{t("Step-by-step demo")}</Link><Link href="/start" className="btn btn-main max-sm:hidden">{t("Start a rescue")}</Link></div></nav>
       <main className="grid gap-3 [&>*]:min-w-0"><Hero /><Failures /><Decide /><Safety /><Speak /><Finish /></main>
     </div>
   );

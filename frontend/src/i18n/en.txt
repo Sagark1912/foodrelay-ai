@@ -595,3 +595,12 @@
 598|Chose a different plan
 599|Approved the new plan
 600|{n} meals are still left after the approved plan.
+601|Check the food details, then press Sign off and start the rescue.
+602|Compare the old plan with the new one, then approve it.
+603|Open Adaption AI to see every request the AI answered.
+604|Press Volunteer cancels, or pull a ticket down, and watch the plan change.
+605|Press Food goes cold and see the safety rules stop it.
+606|Wait until food is on the road, then press Food goes cold.
+607|Guide
+608|Step-by-step demo
+609|Hide guide

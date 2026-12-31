@@ -14,6 +14,7 @@ const Donate = lazy(() => import("./pages/Donate").then((m) => ({ default: m.Don
 const Shelters = lazy(() => import("./pages/Shelters").then((m) => ({ default: m.Shelters })));
 const Prevent = lazy(() => import("./pages/Prevent").then((m) => ({ default: m.Prevent })));
 const AdaptionCenter = lazy(() => import("./pages/AdaptionCenter").then((m) => ({ default: m.AdaptionCenter })));
+const Help = lazy(() => import("./pages/Help").then((m) => ({ default: m.Help })));
 const Passport = lazy(() => import("./pages/Passport").then((m) => ({ default: m.Passport })));
 const VolunteerPhone = lazy(() => import("./pages/Phone").then((m) => ({ default: m.VolunteerPhone })));
 const ShelterPhone = lazy(() => import("./pages/Phone").then((m) => ({ default: m.ShelterPhone })));
@@ -35,6 +36,7 @@ function App() {
     <Suspense fallback={null}>
       <Switch>
         <Route path="/"><Landing /></Route>
+        <Route path="/help"><Help /></Route>
         <Route path="/start"><Start /></Route>
         <Route path="/r/:sid/volunteer/:id">{(p) => <Provide sid={p.sid}><VolunteerPhone id={p.id} /></Provide>}</Route>
         <Route path="/r/:sid/shelter/:id">{(p) => <Provide sid={p.sid}><ShelterPhone id={p.id} /></Provide>}</Route>

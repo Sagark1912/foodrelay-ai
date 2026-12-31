@@ -43,7 +43,7 @@ export function useLanguage(): Lang {
 }
 
 /** English only: "1 day", not "1 days", and no capital for a dish or vehicle in the middle of a sentence. */
-const tidy = (text: string) => text.replace(/\b1(\*\*)? ((?:more |temperature |later |past )?)(people|days|meals|readings|things|minutes|seconds|shelters|plans|guests|events|problems|deliveries)\b/g, (_, bold = "", mid, w) => `1${bold} ${mid}${w === "people" ? "person" : w === "deliveries" ? "delivery" : w.slice(0, -1)}`);
+const tidy = (text: string) => text.replace(/(?<![\d.])\b1(\*\*)? ((?:more |temperature |later |past )?)(people|days|meals|readings|things|minutes|seconds|shelters|plans|guests|events|problems|deliveries)\b/g, (_, bold = "", mid, w) => `1${bold} ${mid}${w === "people" ? "person" : w === "deliveries" ? "delivery" : w.slice(0, -1)}`);
 const fill = (text: string, gaps?: Gaps) => {
   if (!gaps) return text;
   const out = text.replace(/\{(\w+)\}/g, (all, k, at) => (!(k in gaps) ? all : lang === "en" && at > 0 && ["item", "what", "vehicle"].includes(k) ? String(gaps[k]).toLowerCase() : String(gaps[k])));

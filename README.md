@@ -5,6 +5,7 @@
 A wedding lunch in Mysuru has 500 meals left and 90 minutes to serve them. A driver cancels. A shelter closes while the food is already on the road. FoodRelay's agent finds another way each time, or stops the food safely when there isn't one.
 
 - **Live demo:** https://foodrelayai.netlify.app
+- **Step-by-step demo and help:** https://foodrelayai.netlify.app/help
 - **This is a demonstration.** Every person, shelter and donation is invented, and there are no accounts: anyone with a rescue's link can act in it.
 - **Demo video:** _add your video link_
 

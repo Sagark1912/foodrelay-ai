@@ -10,6 +10,7 @@ import { LeafMap } from "../components/LeafMap";
 import { Qr } from "../components/Qr";
 import { Rail } from "../components/Rail";
 import { Approve } from "../components/Approve";
+import { Guide } from "../components/Guide";
 import { SignOff } from "../components/SignOff";
 import { Stats } from "../components/Stats";
 import { Icon } from "../components/Icons";
@@ -167,6 +168,7 @@ export function Control() {
   return (
     <main>
       <FallingTickets />
+      <Guide />
       <div className="grid items-start gap-2.5 lg:grid-cols-[minmax(0,1fr)_23rem] xl:grid-cols-[minmax(0,1fr)_26rem]">
         <div className="grid min-w-0 gap-2.5">
         <Stats donationId={current.id} />
