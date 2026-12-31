@@ -10,7 +10,11 @@
 | Adaptive Data | Ran on 60 examples. Reviewed and **not used**; see datasets/ADAPTIVE_DATA_REVIEW.md |
 | Inference stack | Supported by a setting. Not set up |
 | Accounts, roles, photo upload, SMS, dark mode | Not built |
-| Public repository, live site, video | **To do by the team** |
+| Public repository | Done: https://github.com/Sagark1912/foodrelay-ai |
+| Website | Live: https://foodrelayai.netlify.app |
+| API server on Render | **Not online yet**, so live rescues don't start on the public site |
+| Demo video | **Not recorded yet** |
+| ESP32 temperature probe | Code written, **never tested on hardware** |
 
 ## To repeat the checks
 1. `.venv\Scripts\python backend\scripts\adaption_check.py`

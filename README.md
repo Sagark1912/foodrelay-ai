@@ -5,6 +5,7 @@
 A wedding lunch in Mysuru has 500 meals left and 90 minutes to serve them. A driver cancels. A shelter closes while the food is already on the road. FoodRelay's agent finds another way each time, or stops the food safely when there isn't one.
 
 - **Live demo:** https://foodrelayai.netlify.app
+- **This is a demonstration.** Every person, shelter and donation is invented, and there are no accounts: anyone with a rescue's link can act in it.
 - **Demo video:** _add your video link_
 
 ## The problem
@@ -48,6 +49,10 @@ Adaption is the app's AI. With a key set, no other company's model answers for i
 | Replan | Sees what broke and proposes a new plan | Nothing changes until the coordinator approves it |
 
 It uses the official Python SDK 0.21.0: `models.list` to choose a model the account really has, and `responses.create` with function tools. Details are in [docs/ADAPTION_INTEGRATION.md](docs/ADAPTION_INTEGRATION.md). The **Adaption AI** tab shows recorded requests, times and tokens.
+
+**Models and APIs used:** the Responses API with function tools for every AI decision, on `qwen4-35b-a3b`; the Models API to find a model the account has; and Adaptive Data, run once on 60 synthetic examples. That output was in the wrong format, so the app [doesn't use it](datasets/ADAPTIVE_DATA_REVIEW.md). No model was trained.
+
+**Why Adaption:** function calling lets code hand it only safe plans to choose from. One small, fast model handled English, Hindi and Kannada donations in our tests, typically answering in 1.1 seconds. And Adaptive Data gives a path from coordinators' real choices to a better dataset later.
 
 To turn it on, set `ADAPTION_API_KEY`, then check it:
 
