@@ -64,7 +64,8 @@ def from_response(r: Any) -> dict:
 class Adaption:
     def __init__(self, env=os.environ, client: Optional[httpx.AsyncClient] = None):
         self.timeout = float(env.get("ADAPTION_TIMEOUT_SECONDS") or 30)
-        self.sdk = AsyncAdaption(api_key=env["ADAPTION_API_KEY"], timeout=self.timeout, max_retries=int(env.get("ADAPTION_MAX_RETRIES") or 2),
+        self.sdk = AsyncAdaption(api_key=env["ADAPTION_API_KEY"].strip(),  # a pasted key often brings a line break
+                                  timeout=self.timeout, max_retries=int(env.get("ADAPTION_MAX_RETRIES") or 2),
                                  http_client=client or http_client(self.timeout))
         self.stack = (env.get("ADAPTION_STACK_ID") or "").strip()
         self.dataset = (env.get("ADAPTION_DATASET_ID") or "").strip()

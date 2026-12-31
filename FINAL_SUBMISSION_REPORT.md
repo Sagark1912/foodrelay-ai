@@ -11,7 +11,7 @@
 | 1 to 3 minute demo video | **Missing** |
 
 ## Tested
-- 188 backend tests, TypeScript, the production build and the package security check all pass.
+- 189 backend tests, TypeScript, the production build and the package security check all pass.
 - A full run in a browser with real Adaption, on a local computer: planning, cancellation, replanning, approval, reading a donation, and blocking a donation with missing safety details. No request failed. The run was stopped when the last 180 meals had reached the shelter and were waiting for its scan.
 - Bad AI answers, timeouts, rate limits and outages are covered by tests with a stand-in server. The backup rules finish the job.
 - No keys in the files or in the Git history.

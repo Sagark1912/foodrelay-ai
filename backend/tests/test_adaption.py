@@ -119,6 +119,12 @@ async def test_the_daily_limit_stops_spending():
     assert len(seen) == 1
 
 
+async def test_a_line_break_pasted_with_the_key_is_ignored():
+    brain, seen = connect(lambda b: answer(call("x", {})), ADAPTION_API_KEY="test-key\r\n")
+    await brain.chat([{"role": "user", "content": "hi"}], [])
+    assert len(seen) == 1
+
+
 async def test_a_stack_replaces_the_model():
     brain, seen = connect(lambda b: answer(call("x", {})), ADAPTION_STACK_ID="foodrelay")
     await brain.chat([{"role": "user", "content": "hi"}], [])
